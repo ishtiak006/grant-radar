@@ -1,0 +1,219 @@
+[
+{
+  "id":"apn-2026", "name":"APN Annual Call — CRRP & CAPaBLE 2026", "source":"APN — Asia-Pacific Network for Global Change Research",
+  "type":"Research grant", "mode":"fixed", "deadlines":["2026-11-30"],
+  "deadlineText":"Stage 1 summary proposals: ~30 Nov 2026 (23:59 JST) — confirm on APNIS", "nextCycle":"Annual — call launches each November",
+  "amount":"Varies by programme (see call guide)",
+  "themes":["Climate","Water & WASH"],
+  "note":"The 2026 call launched on 2 Nov 2026, with the CAPaBLE window listed as 2–30 Nov 2026. South Asia priority themes include climate resilience, digital technologies for Earth observation, the climate–health nexus, circular economy and governance.",
+  "bd":"Bangladesh is an APN member country. CRRP research must be multi-country; single-country proposals are accepted only under CAPaBLE, from developing countries.",
+  "steps":["Read the 2026 Call for Proposals and the South Asia priority topics.","Register on APNIS (APN's online submission system).","Choose CRRP (multi-country research) or CAPaBLE (capacity development).","Submit a Stage 1 summary proposal before the deadline (Japan time = Dhaka +3 h).","If shortlisted, submit the full proposal; approved projects start around Oct 2027."],
+  "link":"https://www.apn-gcr.org/opportunities/calls-for-proposals/", "linkLabel":"APN call page"
+},
+{
+  "id":"kncf-2027", "name":"Keidanren Nature Conservation Fund — FY2027 Grants", "source":"Keidanren Nature Conservation Fund (KNCF)",
+  "type":"Grant / call for proposals", "mode":"fixed", "deadlines":["2026-12-01"],
+  "deadlineText":"1 Dec 2026, 17:00 JST (14:00 Dhaka)", "nextCycle":"Annual — Oct to 1 Dec",
+  "amount":"Approx. ¥1M–¥20M; one-year grants (Apr 2027–Mar 2028)", "themes":["Biodiversity"],
+  "note":"FY2027 applications are open from 1 Oct to 1 Dec 2026 through the KNCF Fund Management System, with priority to nature conservation in developing countries of the Asia-Pacific.",
+  "bd":"Organisation must have legal status (or equivalent credibility) and at least 3 years of nature-conservation experience.",
+  "steps":["Confirm your 3-year conservation record and registration documents.","Register on the KNCF Fund Management System.","Complete the online application with budget and proof of incorporation.","Submit before 1 Dec 2026, 17:00 JST."],
+  "link":"https://www2.fundsforngos.org/?p=497917", "linkLabel":"FY2027 call listing"
+},
+{
+  "id":"obc-2027", "name":"OBC Conservation Fund — Small Awards", "source":"Oriental Bird Club",
+  "type":"Grant / call for proposals", "mode":"fixed", "deadlines":["2026-12-15","2027-03-31"],
+  "deadlineText":"15 Dec (projects starting before July) · 31 Mar (main)", "nextCycle":"Annual; emergency awards anytime",
+  "amount":"Small awards up to ~£1,500", "themes":["Biodiversity"],
+  "note":"Supports research and conservation of threatened birds and their habitats in the Oriental region.",
+  "bd":"Priority to projects led by Asian residents, globally threatened species and important bird habitats.",
+  "steps":["Check the OBC Conservation Fund priorities.","Prepare a short proposal (aims, methods, budget, timeline).","Submit via the OBC applications page before the deadline."],
+  "link":"https://www.orientalbirdclub.org/applications", "linkLabel":"OBC applications"
+},
+{
+  "id":"mbz-2027", "name":"Species Conservation Grants", "source":"Mohamed bin Zayed Species Conservation Fund",
+  "type":"Research grant", "mode":"fixed", "deadlines":["2026-10-15","2027-01-31","2027-05-31"],
+  "deadlineText":"Three cycles a year: 31 Jan, 31 May, 15 Oct (midnight GMT)", "nextCycle":"Rolling cycles",
+  "amount":"Up to US$25,000 per project", "themes":["Biodiversity"],
+  "note":"Funds field-based action for one threatened or data-deficient species (animal, plant or fungus).",
+  "bd":"Open to anyone directly involved in species conservation; no nationality restriction.",
+  "steps":["Read the Fund's Criteria and FAQs.","Define one species and concrete field actions.","Complete the online form in English with a USD budget.","Submit before midnight GMT on the cycle deadline (06:00 next day, Dhaka)."],
+  "link":"https://application.speciesconservation.org/", "linkLabel":"Online application"
+},
+{
+  "id":"nagao-cgf", "name":"Nagao CGF Programme for Young Researchers — FY2026 Round 2", "source":"Nagao Natural Environment Foundation (Japan)",
+  "type":"Research grant", "mode":"fixed", "deadlines":["2027-01-31"],
+  "deadlineText":"FY2026 second-round deadline: 31 Jan 2027", "nextCycle":"Two rounds a year",
+  "amount":"See the foundation's guidelines", "themes":["Biodiversity","Climate"],
+  "note":"For international doctoral students from the Asia-Oceania region enrolled in Japan, and young researchers in their home countries.",
+  "bd":"Asia-Oceania researchers are the target group; confirm Bangladesh and your career stage in the guidelines.",
+  "steps":["Download the CGF guidelines from the foundation's website.","Check the eligibility for young researchers in home countries.","Prepare the research plan and budget.","Submit by 31 Jan 2027."],
+  "link":"https://www.nagaofoundation.or.jp/e/", "linkLabel":"Nagao Foundation"
+},
+{
+  "id":"most-srg", "name":"MoST Special Research Grant & R&D Project Grant FY2026–27", "source":"Ministry of Science & Technology",
+  "type":"Research grant", "mode":"watch", "deadlines":[],
+  "deadlineText":"Calls issued; submission deadlines were extended — see the latest notice", "nextCycle":"Annual (mid-year circular)",
+  "amount":"Set by circular (BDT)", "themes":["Climate","Water & WASH","Agriculture & food"],
+  "note":"MoST's notice board lists a call for special research grant proposals and a call for R&D project grants for FY2026–27, each with a later deadline extension, plus a preliminary selection list for R&D projects.",
+  "bd":"For researchers at Bangladeshi universities and research institutes; NGO researchers may need an institutional affiliation.",
+  "steps":["Open the latest notice on most.gov.bd.","Prepare the proposal in the prescribed format.","Get institutional forwarding.","Submit online by the extended deadline."],
+  "link":"https://most.gov.bd/", "linkLabel":"MoST notice board"
+},
+{
+  "id":"kgf-cgp7", "name":"KGF 7th Call — Competitive Grants Program", "source":"Krishi Gobeshona Foundation",
+  "type":"Research grant", "mode":"watch", "deadlines":[],
+  "deadlineText":"Research proposal form posted; deadline not stated on the homepage", "nextCycle":"Periodic calls",
+  "amount":"Project-based (BDT)", "themes":["Agriculture & food","Climate","Water & WASH"],
+  "note":"KGF's notice board lists a 'Research Proposal for 7th Call Competitive Grants Program (CGP)' document.",
+  "bd":"NARS institutes, universities and registered NGOs (NGOs attach registration documents).",
+  "steps":["Download the 7th Call proposal form from KGF's notice board.","Check the call's theme areas and deadline.","Prepare the proposal in KGF format.","Submit as the notice instructs."],
+  "link":"https://www.kgf.org.bd/", "linkLabel":"KGF notice board"
+},
+{
+  "id":"af-innovation", "name":"Adaptation Fund — Innovation, LLA and Learning Grants", "source":"Adaptation Fund",
+  "type":"Grant / call for proposals", "mode":"rolling", "deadlines":[],
+  "deadlineText":"Rolling — submissions for all funding windows accepted any time", "nextCycle":"Rolling",
+  "amount":"Varies by window", "themes":["Climate"],
+  "note":"Windows include NIE Small Grants for Innovation, the Climate Innovation Accelerator (AFCIA), locally led adaptation grants and learning grants.",
+  "bd":"Most windows go through accredited implementing entities; in Bangladesh, PKSF is the national implementing entity route.",
+  "steps":["Pick the funding window on the Adaptation Fund website.","Contact the national implementing entity (PKSF) or an accredited agency.","Prepare the proposal in the window's template.","Submit through the entity; review happens on a rolling basis."],
+  "link":"https://www.adaptation-fund.org/", "linkLabel":"Adaptation Fund"
+},
+{
+  "id":"rufford", "name":"Rufford Small Grants", "source":"Rufford Foundation",
+  "type":"Grant / call for proposals", "mode":"rolling", "deadlines":[],
+  "deadlineText":"Rolling — apply any time", "nextCycle":"Year-round", "amount":"£7,000–£18,000 across four stages", "themes":["Biodiversity"],
+  "note":"Staged funding for early-career conservationists: 1st RSG → 2nd RSG → Booster → Completion.",
+  "bd":"Early-career conservationists in developing countries; individuals apply.",
+  "steps":["Read the grant stages and criteria.","Create an account on the application portal.","Submit the online form.","Arrange three references; review starts once all arrive."],
+  "link":"https://www.rufford.org/", "linkLabel":"Rufford Foundation"
+},
+{
+  "id":"darwin-r33", "name":"Darwin Initiative (Round 32 / next: Round 33)", "source":"Darwin Initiative (UK Defra)",
+  "type":"Grant / call for proposals", "mode":"invite", "deadlines":["2026-11-30"],
+  "deadlineText":"R32 Main Stage 2 (invited only): 30 Nov 2026", "nextCycle":"Round 33 expected ~May 2027",
+  "amount":"Up to £5M (Extra); smaller Capability & Capacity grants", "themes":["Biodiversity"],
+  "note":"Round 32 open stages closed Jul–Aug 2026 and narrowed geographic eligibility to parts of ~36 countries.",
+  "bd":"Confirm Bangladesh is on the eligible list before preparing a Round 33 bid.",
+  "steps":["Read the guidance and eligible-country map.","Register on Flexi-Grant.","Submit a Stage 1 concept note.","If invited, submit Stage 2."],
+  "link":"https://www.darwininitiative.org.uk/apply/", "linkLabel":"Darwin — How to apply"
+},
+{
+  "id":"whitley-2028", "name":"Whitley Awards", "source":"Whitley Fund for Nature",
+  "type":"Award / prize", "mode":"fixed", "deadlines":["2026-10-30"],
+  "deadlineText":"2027 round closed 30 Oct 2026", "nextCycle":"2028 round expected ~Aug 2027", "amount":"£50,000 for one year", "themes":["Biodiversity"],
+  "note":"Winners announced in London in April 2027; laddered follow-on funding available.",
+  "bd":"Mid-career national leaders at a locally incorporated NGO, not-for-profit or university.",
+  "steps":["Register on the WFN portal.","Complete the online application.","Nominate three referees.","Shortlisted applicants are interviewed in January."],
+  "link":"https://whitleyaward.org/apply-for-conservation-funding/", "linkLabel":"Whitley — Apply"
+},
+{
+  "id":"clp-2028", "name":"CLP Future Conservationist Awards", "source":"Conservation Leadership Programme",
+  "type":"Award / prize", "mode":"fixed", "deadlines":["2026-10-30"],
+  "deadlineText":"2027 concept notes closed 30 Oct 2026", "nextCycle":"Next call ~Sep–Oct 2027", "amount":"Up to US$15,000", "themes":["Biodiversity"],
+  "note":"Includes leadership training and alumni network; Follow-up Awards later.",
+  "bd":"Teams of 3+ nationals with under 5 years' experience; check the country list.",
+  "steps":["Form a team of 3+ early-career nationals.","Read the guidelines.","Submit a concept note.","If invited, submit the full proposal."],
+  "link":"https://www.conservationleadershipprogramme.org/", "linkLabel":"CLP website"
+},
+{
+  "id":"ngs", "name":"National Geographic Society Grants (Level I / II)", "source":"National Geographic Society",
+  "type":"Research grant", "mode":"expected", "deadlines":[],
+  "deadlineText":"Themed RFPs; deadlines historically in April and October", "nextCycle":"Watch for spring 2027 RFPs",
+  "amount":"Level I ≤ US$20,000 · Level II ≤ US$100,000", "themes":["Biodiversity","Water & WASH"],
+  "note":"Recent RFPs relevant to Bangladesh include coastal and riverine stewardship and blue-forest ecosystems.",
+  "bd":"Open worldwide to applicants 18+.",
+  "steps":["Browse current RFPs.","Create an NGS account.","Use the Level I template and budget guidelines.","Submit in English."],
+  "link":"https://www.nationalgeographic.org/society/grants-and-investments/rfp-common-waters/", "linkLabel":"Example RFP"
+},
+{
+  "id":"toyota-2027", "name":"Toyota Foundation International Grant Program", "source":"Toyota Foundation",
+  "type":"Research grant", "mode":"fixed", "deadlines":["2026-05-30"],
+  "deadlineText":"2026 window: 1 Apr–30 May 2026 (closed)", "nextCycle":"2027 call expected ~Apr–May 2027", "amount":"Total pool ¥80 million (2026)", "themes":["Climate"],
+  "note":"Cross-border collaboration on shared Asian issues.", "bd":"South Asia, including Bangladesh, is eligible.",
+  "steps":["Read the year's guidelines.","Download the form.","Build a 2+ country team.","Submit online before the May deadline."],
+  "link":"https://www.toyotafound.or.jp/english/grant/international/", "linkLabel":"Toyota Foundation"
+},
+{
+  "id":"twas", "name":"TWAS Research Grants", "source":"TWAS",
+  "type":"Research grant", "mode":"expected", "deadlines":[],
+  "deadlineText":"Usually closes ~March–April", "nextCycle":"Watch for 2027 call", "amount":"Research units up to ~US$67,700", "themes":["Climate"],
+  "note":"Equipment, consumables and MSc support for researchers in S&T-lagging countries.",
+  "bd":"Check that Bangladesh is on TWAS's current eligible list and your field qualifies.",
+  "steps":["Pick the scheme.","Prepare the proposal with budget.","Apply online by the deadline."],
+  "link":"https://twas.org/opportunity/twas-research-grants-programme-basic-sciences-groups", "linkLabel":"TWAS Research Grants"
+},
+{
+  "id":"belmont", "name":"Belmont Forum — Biodiversity 3 (upcoming)", "source":"Belmont Forum",
+  "type":"Research grant", "mode":"expected", "deadlines":[],
+  "deadlineText":"Listed under future opportunities", "nextCycle":"Expected 2027", "amount":"Funded by participating national agencies", "themes":["Biodiversity","Climate"],
+  "note":"Transdisciplinary consortia on global environmental change.",
+  "bd":"Consortia of 3+ countries; Bangladeshi teams usually join as partners.",
+  "steps":["Subscribe to Belmont Forum news.","Find partners in funding countries.","Register the consortium on BFgo.","Submit the full proposal."],
+  "link":"https://belmontforum.org/", "linkLabel":"Belmont Forum"
+},
+{
+  "id":"horizon", "name":"Horizon Europe — consortium calls", "source":"Horizon Europe (EU Funding & Tenders Portal)",
+  "type":"Research grant", "mode":"rolling", "deadlines":[],
+  "deadlineText":"Many calls a year; deadlines per topic", "nextCycle":"Per work programme", "amount":"Per topic", "themes":["Climate","Water & WASH","Biodiversity"],
+  "note":"Bangladesh is on the list of low- to middle-income countries automatically eligible for Horizon Europe funding.",
+  "bd":"Join an EU-led consortium; recheck eligibility after Bangladesh's LDC graduation.",
+  "steps":["Search topics on the EU Funding & Tenders Portal.","Register your organisation (PIC number).","Join or form a consortium.","Submit through the portal before the topic deadline."],
+  "link":"https://ec.europa.eu/info/funding-tenders/opportunities/portal", "linkLabel":"EU Funding & Tenders"
+},
+{
+  "id":"sgpbd", "name":"GEF Small Grants Programme — Bangladesh (OP8)", "source":"GEF Small Grants Programme",
+  "type":"Grant / call for proposals", "mode":"watch", "deadlines":[],
+  "deadlineText":"Calls announced by UNDP Bangladesh", "nextCycle":"Watch for next OP8 call", "amount":"Small grants (set per call)", "themes":["Biodiversity","Climate"],
+  "note":"UNDP Bangladesh recently signed grants with 12 organisations for biodiversity, restoration, climate resilience and livelihoods.",
+  "bd":"Bangladeshi CSOs, NGOs and CBOs; co-financing usually expected.",
+  "steps":["Read the OP8 country programme strategy.","Watch UNDP Bangladesh notices.","Prepare a proposal in the OP8 template."],
+  "link":"https://sgp.undp.org", "linkLabel":"GEF SGP"
+},
+{
+  "id":"cso-challenge", "name":"GEF SGP CSO Challenge — Asia-Pacific round", "source":"IUCN",
+  "type":"Grant / call for proposals", "mode":"expected", "deadlines":[],
+  "deadlineText":"Asia-Pacific call pending", "nextCycle":"After earlier regional rounds", "amount":"Per regional call", "themes":["Biodiversity","Climate"],
+  "note":"Global pilot launched June 2026; earlier rounds allowed ~2 weeks for concept notes.",
+  "bd":"CSOs with proven environmental solutions to scale.",
+  "steps":["Follow IUCN news.","Attend the webinar.","Submit a concept note quickly.","Finalists submit full proposals."],
+  "link":"https://iucn.org/story/202606/calling-civil-society-organisations-proven-environmental-solutions-new-iucn-gef-grants", "linkLabel":"IUCN announcement"
+},
+{
+  "id":"bcctf", "name":"Bangladesh Climate Change Trust Fund projects", "source":"Bangladesh Climate Change Trust",
+  "type":"Grant / call for proposals", "mode":"watch", "deadlines":[],
+  "deadlineText":"Reviewed in Trustee Board batches", "nextCycle":"Ongoing", "amount":"Project-based (BDT)", "themes":["Climate"],
+  "note":"Government fund under MoEFCC; NGOs often join through public-sector partners.",
+  "bd":"Mainly government agencies, public universities and research bodies.",
+  "steps":["Prepare the PPCCTF format (largely Bangla).","Submit via BCCT's online proposal module.","Obtain ministry endorsement.","Await Trustee Board approval."],
+  "link":"https://ims.cegisbd.com/bcct/document/User_Manual_BCCT_General_User.pdf", "linkLabel":"BCCT proposal manual"
+},
+{
+  "id":"jfge-2028", "name":"Japan Fund for Global Environment — NGO Grants", "source":"Japan Fund for Global Environment (JFGE)",
+  "type":"Grant / call for proposals", "mode":"fixed", "deadlines":["2026-11-16"],
+  "deadlineText":"FY2027 window 13 Oct–16 Nov 2026 (closed)", "nextCycle":"FY2028 window ~Oct–Nov 2027", "amount":"Typically ¥0.5M–¥3M+", "themes":["Climate","Biodiversity"],
+  "note":"Funds NGO environmental conservation in DAC ODA-recipient countries.",
+  "bd":"Applications in Japanese; foreign applicants generally need a Japan-based agent.",
+  "steps":["Find a Japanese partner early.","Complete JFGE's eligibility check.","Prepare forms in Japanese.","Submit online in the window."],
+  "link":"https://www.erca.go.jp/jfge/english/", "linkLabel":"JFGE"
+},
+{
+  "id":"unicef-vf", "name":"UNICEF Venture Fund — seed investments", "source":"UNICEF Venture Fund",
+  "type":"Startup / innovation", "mode":"watch", "deadlines":[],
+  "deadlineText":"Themed calls; watch the website", "nextCycle":"Per call", "amount":"Up to US$100,000 seed; up to US$400,000 growth", "themes":["Climate","Health"],
+  "note":"Equity-free funding for early-stage, open-source tech startups.",
+  "bd":"Startups registered in programme countries, including Bangladesh.",
+  "steps":["Check open calls on the Venture Fund site.","Prepare a prototype and open-source plan.","Submit the online application."],
+  "link":"https://www.unicefventurefund.org/", "linkLabel":"UNICEF Venture Fund"
+},
+{
+  "id":"idea-preseed", "name":"iDEA Pre-Seed Startup Grant & SME Grant", "source":"iDEA (ICT Division)",
+  "type":"Startup / innovation", "mode":"watch", "deadlines":[],
+  "deadlineText":"Rounds announced by iDEA", "nextCycle":"Per round", "amount":"Set per round (BDT)", "themes":["Climate","Agriculture & food"],
+  "note":"Pre-seed grants for early-stage startups and SME grants for ICT-based entrepreneurs.",
+  "bd":"Bangladeshi founders and ICT-based SMEs.",
+  "steps":["Watch idea.gov.bd and its Facebook page.","Register on the iDEA portal.","Submit the application with pitch and business plan.","Attend pitching if shortlisted."],
+  "link":"https://idea.gov.bd/", "linkLabel":"iDEA"
+}
+]

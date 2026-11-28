@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grant Radar Bangladesh — research, project & startup funding</title>
+<meta name="description" content="Funding radar for Bangladeshi environmental organisations: research grants, project calls and startup funds, with deadlines and how to apply. Updated automatically twice a day.">
+<style>
+:root{
+  --bg:#f6f5f2; --surface:#fcfcfb; --surface-2:#f0eee9; --line:#e2dfd8;
+  --ink:#1b2430; --ink-2:#4a5562; --ink-3:#7a8490;
+  --brand:#1F3A5F; --brand-ink:#fff; --head:#1F3A5F; --head-ink:#c9d6e6;
+  --s-open:#2e7d4f; --s-soon:#b26a00; --s-closed:#8a9099; --s-roll:#2F6299; --s-exp:#6b6f78; --s-new:#C94F2C;
+  --radius:14px; --shadow:0 1px 2px rgba(20,30,40,.06),0 4px 16px rgba(20,30,40,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#141413; --surface:#1a1a19; --surface-2:#232321; --line:#33332f;
+    --ink:#ecebe7; --ink-2:#b9b7b0; --ink-3:#8b8a84;
+    --brand:#9fbfe6; --brand-ink:#0f1a28; --head:#16263b; --head-ink:#a9bbd1;
+    --s-open:#5cc489; --s-soon:#f0a43a; --s-closed:#8b8a84; --s-roll:#7fa9de; --s-exp:#a19f99; --s-new:#E06D4A;
+    --shadow:none;
+  }
+}
+*{box-sizing:border-box} html,body{margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali","Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header.top{background:var(--head);color:#fff;padding:26px 0 22px}
+header.top h1{margin:0;font-size:clamp(1.35rem,3vw,1.9rem);letter-spacing:-.01em}
+header.top p{margin:6px 0 0;color:var(--head-ink);font-size:.95rem;max-width:780px}
+.meta{margin-top:12px;font-size:.82rem;color:var(--head-ink);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.meta a{color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:-14px 0 16px;position:relative}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+.kpi .lbl{font-size:.76rem;color:var(--ink-3);text-transform:uppercase;letter-spacing:.04em}
+.kpi .val{font-size:1.9rem;font-weight:700;line-height:1.15;margin-top:2px;font-variant-numeric:tabular-nums}
+.kpi .sub{font-size:.8rem;color:var(--ink-2);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin:8px 0 14px;overflow-x:auto}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;font:inherit;font-weight:600;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--brand)}
+.tab .n{font-weight:400;color:var(--ink-3);margin-left:4px}
+h2.sec{font-size:1rem;margin:16px 0 10px;display:flex;align-items:baseline;gap:8px}
+h2.sec small{font-weight:400;color:var(--ink-3);font-size:.82rem}
+.upcoming{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.up{flex:0 0 230px;scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.up:hover,.up:focus-visible{border-color:var(--brand);outline:none}
+.up .d{font-size:.78rem;color:var(--ink-3)} .up .n{font-weight:600;font-size:.9rem;margin:2px 0 4px;line-height:1.3}
+.up .f{font-size:.78rem;color:var(--ink-2)} .up .days{font-size:.8rem;font-weight:600;margin-top:4px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px;box-shadow:var(--shadow)}
+.filters input[type=search]{flex:1 1 220px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);color:var(--ink);font:inherit}
+.filters select,.btn{padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);color:var(--ink);font:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{border-color:var(--brand)} .btn.primary{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+@media (max-width:640px){.filters select,.filters .btn{flex:1 1 45%}}
+.count{font-size:.85rem;color:var(--ink-3);margin:10px 2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px 12px;cursor:pointer;display:flex;flex-direction:column;gap:7px;text-align:left;font:inherit;color:inherit;box-shadow:var(--shadow)}
+.card:hover,.card:focus-visible{border-color:var(--brand);outline:none}
+.card h3{margin:0;font-size:.98rem;line-height:1.32}
+.card .funder{font-size:.82rem;color:var(--ink-2)}
+.card .sum{font-size:.84rem;color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:.74rem;padding:3px 9px;border-radius:999px;background:var(--surface-2);color:var(--ink-2);border:1px solid var(--line);white-space:nowrap}
+.status{display:inline-flex;align-items:center;gap:5px;font-size:.74rem;font-weight:600;padding:3px 9px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.st-open{color:var(--s-open)} .st-soon{color:var(--s-soon)} .st-closed{color:var(--s-closed)} .st-roll{color:var(--s-roll)} .st-exp{color:var(--s-exp)}
+.new{font-size:.7rem;font-weight:700;letter-spacing:.04em;color:#fff;background:var(--s-new);border-radius:6px;padding:2px 7px}
+.origin{font-size:.72rem;color:var(--ink-3)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:.83rem}
+.kv dt{color:var(--ink-3)} .kv dd{margin:0;font-variant-numeric:tabular-nums}
+.more{font-size:.8rem;color:var(--brand);margin-top:auto}
+.empty{padding:36px;text-align:center;color:var(--ink-3);background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius)}
+.socials{display:flex;flex-wrap:wrap;gap:6px}
+.socials a{font-size:.75rem;padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);text-decoration:none;color:var(--ink-2)}
+.socials a:hover{border-color:var(--brand);color:var(--brand)}
+table.log{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:.85rem}
+table.log th,table.log td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.log th{background:var(--surface-2);font-weight:600;color:var(--ink-2)}
+table.log td.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.note{font-size:.86rem;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;padding:10px 14px;margin:10px 0}
+.scrim{position:fixed;inset:0;background:rgba(10,15,25,.45);opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(580px,100%);background:var(--surface);z-index:21;transform:translateX(100%);transition:transform .25s ease;display:flex;flex-direction:column;border-left:1px solid var(--line)}
+.drawer.on{transform:none}
+@media (max-width:640px){.drawer{top:auto;bottom:0;height:90%;width:100%;border-radius:18px 18px 0 0;transform:translateY(100%);border-left:0;border-top:1px solid var(--line)}.drawer.on{transform:none}}
+.dh{padding:18px 20px 12px;border-bottom:1px solid var(--line);position:relative}
+.dh h3{margin:8px 40px 4px 0;font-size:1.15rem;line-height:1.3}
+.dh .funder{color:var(--ink-2);font-size:.9rem}
+.close{position:absolute;right:12px;top:14px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size:18px;cursor:pointer;line-height:1}
+.db{padding:16px 20px 28px;overflow-y:auto}
+.db h4{margin:18px 0 6px;font-size:.76rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3)}
+.db h4:first-child{margin-top:0}
+.db p{margin:0;font-size:.93rem}
+.dbox{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dbox>div{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.dbox .lbl{font-size:.74rem;color:var(--ink-3)} .dbox .big{font-weight:700;font-size:1rem;margin-top:2px}
+ol.steps{margin:0;padding-left:20px;font-size:.93rem} ol.steps li{margin:4px 0}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.verify{font-size:.78rem;color:var(--ink-3);margin-top:16px;border-top:1px dashed var(--line);padding-top:10px}
+.mini{display:flex;flex-direction:column;gap:6px}
+.mini button{text-align:left;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;font-size:.86rem;color:inherit;cursor:pointer}
+.mini button:hover{border-color:var(--brand)}
+footer{color:var(--ink-3);font-size:.8rem;padding:30px 0 40px} footer p{margin:4px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>Grant Radar Bangladesh</h1>
+    <p>Research grants, project calls and startup funds for environmental organisations in Bangladesh. Tap any item to see the latest circular, the deadline and how to apply.</p>
+    <div class="meta" id="meta">Loading data…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="kpis" id="kpis" aria-label="Summary"></section>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-tab="opps">Opportunities<span class="n" id="nOpps"></span></button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="dir">Funders directory<span class="n" id="nDir"></span></button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="log">Scan status</button>
+  </div>
+
+  <!-- OPPORTUNITIES -->
+  <section id="tab-opps">
+    <h2 class="sec">Next deadlines <small>from today</small></h2>
+    <div class="upcoming" id="upcoming"></div>
+
+    <h2 class="sec">All opportunities <small>hand-checked + found by the scanner</small></h2>
+    <div class="filters" role="search">
+      <label class="sr" for="q">Search</label>
+      <input type="search" id="q" placeholder="Search title, funder, theme…">
+      <label class="sr" for="fType">Type</label>
+      <select id="fType"><option value="">All types</option></select>
+      <label class="sr" for="fCat">Funder category</label>
+      <select id="fCat"><option value="">All funder categories</option></select>
+      <label class="sr" for="fStatus">Status</label>
+      <select id="fStatus">
+        <option value="">All statuses</option>
+        <option value="open">Open now</option>
+        <option value="soon">Closing ≤ 30 days</option>
+        <option value="new">New this week</option>
+        <option value="roll">Rolling / anytime</option>
+        <option value="exp">Watch / deadline not stated</option>
+        <option value="closed">Closed</option>
+      </select>
+      <label class="sr" for="fTheme">Theme</label>
+      <select id="fTheme"><option value="">All themes</option></select>
+      <label class="sr" for="sort">Sort</label>
+      <select id="sort">
+        <option value="deadline">Sort: next deadline</option>
+        <option value="recent">Sort: newest first</option>
+        <option value="name">Sort: A–Z</option>
+      </select>
+      <button class="btn" id="csv" type="button">Download CSV</button>
+    </div>
+    <div class="count" id="count" aria-live="polite"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- DIRECTORY -->
+  <section id="tab-dir" hidden>
+    <div class="filters" role="search">
+      <label class="sr" for="dq">Search funders</label>
+      <input type="search" id="dq" placeholder="Search funder, what they fund…">
+      <label class="sr" for="dCat">Category</label>
+      <select id="dCat"><option value="">All categories</option></select>
+      <label class="sr" for="dOffer">Offers</label>
+      <select id="dOffer">
+        <option value="">Everything they offer</option>
+        <option value="research">Research</option>
+        <option value="grant">Grants</option>
+        <option value="project">Projects / consultancy</option>
+        <option value="startup">Startup</option>
+        <option value="fellow">Fellowship</option>
+        <option value="award|prize">Award / prize</option>
+      </select>
+    </div>
+    <div class="count" id="dcount"></div>
+    <div class="grid" id="dgrid"></div>
+  </section>
+
+  <!-- SCAN LOG -->
+  <section id="tab-log" hidden>
+    <div class="note" id="logNote"></div>
+    <div class="tablewrap"><table class="log" id="logTable"></table></div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p><strong>Always confirm on the funder's official page before applying.</strong> Items marked "Found by scanner" were picked up automatically from funder websites; their deadline and steps are extracted text and may be incomplete.</p>
+  <p>Funder list: <code>data/sources.csv</code> · hand-checked opportunities: <code>data/curated.json</code> · scanner: <code>scripts/scan.py</code>.</p>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" aria-hidden="true">
+  <div class="dh">
+    <button class="close" id="dClose" aria-label="Close">×</button>
+    <div class="row" id="dChips"></div>
+    <h3 id="dTitle"></h3>
+    <div class="funder" id="dFunder"></div>
+  </div>
+  <div class="db" id="dBody"></div>
+</aside>
+
+<script>
+/* ===== Settings =====
+   REPO: your GitHub "username/repository" — turns on the "Run scan now" link.
+   Example: const REPO = "ishtiak-mahmud/grant-radar";                       */
+const REPO = "";
+/* ==================== */
+
+const DAY = 86400000;
+const today = new Date(); today.setHours(0,0,0,0);
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const fmt = d => d.toLocaleDateString("en-GB", {day:"numeric", month:"short", year:"numeric"});
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
+const $ = id => document.getElementById(id);
+
+const APPLY_DEFAULT = {
+  "UN agency": ["Register as a vendor/partner on UNGM (ungm.org) and, for NGOs, on the UN Partner Portal.","Read the notice and its ToR or call document.","Prepare the technical and financial proposal in the required format.","Submit through the portal or e-mail named in the notice before the deadline."],
+  "Development bank": ["Create a profile on the bank's consultant portal (World Bank / ADB CMS).","Watch EOIs for Bangladesh projects and read the ToR.","Submit the EOI or proposal through the portal by the deadline."],
+  "Bilateral donor": ["Check the embassy or agency call document for eligibility.","Register where required (EU calls: organisation PIC on the Funding & Tenders portal).","Submit the concept note or full proposal as the call instructs."],
+  "Climate / environment fund": ["Check whether the window is direct-access or through an accredited entity (PKSF, UNDP etc.).","Prepare a concept note in the fund's template.","Submit directly or through the entity; follow the review stages."],
+  "INGO / NGO": ["Read the call or RFP on the organisation's website.","Prepare the proposal or EOI with organisational documents (NGOAB registration etc.).","Submit by e-mail or form before the deadline."],
+  "Research funder": ["Read the call guide and eligibility.","Register on the funder's online portal.","Prepare the proposal with budget and institutional endorsement.","Submit before the deadline; watch for second-stage invitations."],
+  "Conservation fund": ["Check eligibility and priority species/habitats.","Complete the online form with budget (usually USD/GBP) and references.","Submit before the cycle deadline."],
+  "Startup / innovation": ["Check the open cohort or call and eligibility.","Prepare a pitch deck, traction data and team details.","Apply through the online form; shortlisted teams pitch."],
+  "Bangladesh government": ["Read the circular on the ministry/agency website.","Prepare the proposal in the prescribed format (often Bangla).","Get institutional forwarding and submit online or by hand by the deadline."],
+  "Bangladesh foundation": ["Read the call notice and theme areas.","Submit a concept note or proposal in the foundation's format.","Attach registration documents; follow technical review."],
+  "Opportunity portal": ["Open the original funder notice linked from the listing.","Follow the funder's own application instructions — portals only list calls."]
+};
+
+let D = null, SRC = {}, OPPS = [];
+
+function loadData(){
+  if (window.RADAR) return init(window.RADAR);   // data already embedded (preview build)
+  const s = document.createElement("script");
+  s.src = "data/radar-data.js?v=" + Date.now();   // always fetch the latest scan
+  s.onload = () => { if (window.RADAR) init(window.RADAR); else failLoad(); };
+  s.onerror = failLoad;
+  document.head.appendChild(s);
+}
+function failLoad(){ $("meta").textContent = "Could not load data/radar-data.js — keep it next to index.html."; }
+
+function statusOf(deadlines, mode){
+  const dates = (deadlines||[]).filter(Boolean).map(parse).sort((a,b)=>a-b);
+  const next = dates.find(d => d >= today) || null;
+  const last = dates.length ? dates[dates.length-1] : null;
+  const days = next ? Math.round((next - today)/DAY) : null;
+  if (mode === "rolling") return {st:"roll", label:"Rolling", next, last, days};
+  if (mode === "invite") return {st:"exp", label: next ? "Invited stage only" : "By invitation", next, last, days};
+  if (next) return days <= 30 ? {st:"soon", label:"Closing soon", next, last, days} : {st:"open", label:"Open", next, last, days};
+  if (last) return {st:"closed", label:"Closed", next, last, days};
+  return {st:"exp", label: mode === "expected" ? "Expected" : mode === "watch" ? "Watch" : "Deadline not stated", next, last, days};
+}
+const daysText = o => o.days === null ? "" : o.days === 0 ? "Due today" : o.days === 1 ? "1 day left" : o.days + " days left";
+
+function init(data){
+  D = data;
+  D.sources.forEach(s => SRC[s.Organization] = s);
+  const newCut = new Date(today.getTime() - (D.newDays||7)*DAY);
+
+  OPPS = [
+    ...D.curated.map(c => ({
+      id: "c-" + c.id, origin: "verified", title: c.name, source: c.source, type: c.type,
+      themes: c.themes || [], summary: c.note, amount: c.amount, bd: c.bd, steps: c.steps,
+      howText: "", link: c.link, linkLabel: c.linkLabel, deadlineText: c.deadlineText, nextCycle: c.nextCycle,
+      ...statusOf(c.deadlines, c.mode), isNew: false, firstSeen: null
+    })),
+    ...D.items.map(i => ({
+      id: "s-" + i.id, origin: "scanned", title: i.title, source: i.source, type: i.type,
+      themes: i.themes || [], summary: i.summary, amount: "", bd: "", steps: null,
+      howText: i.howToApply, link: i.url, linkLabel: i.isPdf ? "Open circular (PDF)" : "Open circular",
+      deadlineText: i.deadline ? "Deadline found in the notice text" : "No deadline found in the notice — open the circular",
+      nextCycle: "", ...statusOf(i.deadline ? [i.deadline] : [], "fixed"),
+      isNew: parse(i.firstSeen) >= newCut, firstSeen: i.firstSeen
+    }))
+  ].map(o => ({...o, category: (SRC[o.source]||{}).Category || ""}));
+
+  // meta line
+  const gen = new Date(D.generated);
+  const scannedAny = (D.scanLog||[]).length > 0;
+  $("meta").innerHTML = [
+    `${D.sources.length} funders tracked`,
+    scannedAny ? `last scan ${esc(gen.toLocaleString("en-GB",{timeZone:"Asia/Dhaka",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}))} (Dhaka)` : "first automatic scan pending",
+    "updates twice a day",
+    REPO ? `<a href="https://github.com/${esc(REPO)}/actions/workflows/scan.yml" target="_blank" rel="noopener">Run scan now ↗</a>` : ""
+  ].filter(Boolean).join(" · ");
+
+  // filter options
+  const uniq = arr => [...new Set(arr.filter(Boolean))].sort();
+  uniq(OPPS.map(o=>o.type)).forEach(t => $("fType").add(new Option(t,t)));
+  uniq(OPPS.map(o=>o.category)).forEach(t => $("fCat").add(new Option(t,t)));
+  uniq(OPPS.flatMap(o=>o.themes)).forEach(t => $("fTheme").add(new Option(t,t)));
+  uniq(D.sources.map(s=>s.Category)).forEach(t => $("dCat").add(new Option(t,t)));
+
+  renderKpis(); renderUpcoming(); renderGrid(); renderDir(); renderLog();
+  ["q","fType","fCat","fStatus","fTheme","sort"].forEach(id => $(id).addEventListener("input", renderGrid));
+  ["dq","dCat","dOffer"].forEach(id => $(id).addEventListener("input", renderDir));
+  if (location.hash.startsWith("#o=")) openOpp(decodeURIComponent(location.hash.slice(3)));
+  if (location.hash.startsWith("#f=")) openFunder(decodeURIComponent(location.hash.slice(3)));
+}
+
+function renderKpis(){
+  const open = OPPS.filter(o => o.st==="open" || o.st==="soon");
+  const soon = OPPS.filter(o => o.st==="soon");
+  const fresh = OPPS.filter(o => o.isNew);
+  const tiles = [
+    {lbl:"Open now", val:open.length, sub:"with a future deadline"},
+    {lbl:"Closing ≤ 30 days", val:soon.length, sub: soon.slice().sort((a,b)=>a.next-b.next).map(o=>o.source.split(" (")[0]).slice(0,2).join(", ") || "None"},
+    {lbl:"New this week", val:fresh.length, sub: fresh.length ? "found by the scanner" : (D.scanLog||[]).length ? "nothing new" : "after first scan"},
+    {lbl:"Funders tracked", val:D.sources.length, sub:"websites & RSS checked"}
+  ];
+  $("kpis").innerHTML = tiles.map(t => `<div class="kpi"><div class="lbl">${esc(t.lbl)}</div><div class="val">${esc(t.val)}</div><div class="sub" title="${esc(t.sub)}">${esc(t.sub)}</div></div>`).join("");
+  $("nOpps").textContent = OPPS.length; $("nDir").textContent = D.sources.length;
+}
+
+const badge = o => `<span class="status st-${o.st}">${esc(o.label)}</span>`;
+
+function renderUpcoming(){
+  const up = OPPS.filter(o => o.next).sort((a,b) => a.next - b.next).slice(0, 14);
+  $("upcoming").innerHTML = up.length ? up.map(o => `
+    <button class="up" data-opp="${esc(o.id)}">
+      <div class="d">${fmt(o.next)}</div>
+      <div class="n">${esc(o.title)}</div>
+      <div class="f">${esc(o.source)}</div>
+      <div class="days st-${o.st}">${esc(daysText(o))}</div>
+    </button>`).join("") : `<div class="empty">No dated deadlines ahead.</div>`;
+}
+
+function filteredOpps(){
+  const q = $("q").value.trim().toLowerCase(), t = $("fType").value, c = $("fCat").value,
+        s = $("fStatus").value, th = $("fTheme").value, sort = $("sort").value;
+  let list = OPPS.filter(o => {
+    if (t && o.type !== t) return false;
+    if (c && o.category !== c) return false;
+    if (th && !o.themes.includes(th)) return false;
+    if (s === "open" && !(o.st==="open"||o.st==="soon")) return false;
+    if (s === "new" && !o.isNew) return false;
+    if (s && !["open","new"].includes(s) && o.st !== s) return false;
+    if (q && ![o.title,o.source,o.summary,o.type,o.category,o.themes.join(" ")].join(" ").toLowerCase().includes(q)) return false;
+    return true;
+  });
+  const rank = {soon:0, open:1, roll:2, exp:3, closed:4};
+  if (sort === "name") list.sort((a,b) => a.title.localeCompare(b.title));
+  else if (sort === "recent") list.sort((a,b) => (b.firstSeen||"").localeCompare(a.firstSeen||"") || rank[a.st]-rank[b.st]);
+  else list.sort((a,b) => rank[a.st]-rank[b.st] || (a.next||Infinity)-(b.next||Infinity) || (b.isNew-a.isNew) || a.title.localeCompare(b.title));
+  return list;
+}
+
+function renderGrid(){
+  const list = filteredOpps();
+  $("count").textContent = `Showing ${list.length} of ${OPPS.length}`;
+  $("grid").innerHTML = list.length ? list.map(o => `
+    <button class="card" data-opp="${esc(o.id)}">
+      <div class="row">${o.isNew ? '<span class="new">NEW</span>' : ""}${badge(o)}<span class="chip">${esc(o.type)}</span></div>
+      <h3>${esc(o.title)}</h3>
+      <div class="funder">${esc(o.source)}</div>
+      ${o.summary ? `<div class="sum">${esc(o.summary)}</div>` : ""}
+      <dl class="kv"><dt>Deadline</dt><dd>${o.next ? fmt(o.next)+" · "+esc(daysText(o)) : o.st==="closed" ? "Closed "+fmt(o.last) : esc(o.deadlineText)}</dd></dl>
+      <div class="row"><span class="origin">${o.origin==="verified" ? "Hand-checked" : "Found by scanner" + (o.firstSeen ? " · " + fmt(parse(o.firstSeen)) : "")}</span></div>
+      <span class="more">Circular &amp; how to apply →</span>
+    </button>`).join("") : `<div class="empty">No matches. Try clearing a filter.</div>`;
+}
+
+function socialsHtml(s){
+  const map = [["Website","Website"],["Facebook","Facebook"],["LinkedIn","LinkedIn"],["X (Twitter)","X"],["YouTube","YouTube"],["Instagram","Instagram"]];
+  return `<div class="socials">${map.map(([k,l]) => safeUrl(s[k]) ? `<a href="${esc(s[k])}" target="_blank" rel="noopener">${l}</a>` : "").join("")}</div>`;
+}
+function applySteps(src){
+  if (src && src["How to apply"]) return src["How to apply"].split(/\s*\|\s*|\n/).filter(Boolean);
+  return APPLY_DEFAULT[(src||{}).Category] || APPLY_DEFAULT["Research funder"];
+}
+
+function renderDir(){
+  const q = $("dq").value.trim().toLowerCase(), c = $("dCat").value, off = $("dOffer").value;
+  const list = D.sources.filter(s => {
+    if (c && s.Category !== c) return false;
+    if (off && !new RegExp(off, "i").test(s.Offers + " " + s["What they fund"])) return false;
+    if (q && ![s.Organization, s.Category, s.Offers, s["What they fund"]].join(" ").toLowerCase().includes(q)) return false;
+    return true;
+  }).sort((a,b) => a.Organization.localeCompare(b.Organization));
+  $("dcount").textContent = `Showing ${list.length} of ${D.sources.length} funders`;
+  $("dgrid").innerHTML = list.map(s => {
+    const n = OPPS.filter(o => o.source === s.Organization && o.st !== "closed").length;
+    return `<button class="card" data-funder="${esc(s.Organization)}">
+      <div class="row"><span class="chip">${esc(s.Category)}</span><span class="chip">${esc(s.Offers)}</span>${n ? `<span class="status st-open">${n} current</span>` : ""}</div>
+      <h3>${esc(s.Organization)}</h3>
+      <div class="sum">${esc(s["What they fund"])}</div>
+      <span class="more">Links, how to apply &amp; notices →</span>
+    </button>`;
+  }).join("");
+}
+
+function renderLog(){
+  const log = (D.scanLog||[]).slice().sort((a,b) => (a.status==="ok")-(b.status==="ok") || a.source.localeCompare(b.source));
+  if (!log.length){
+    $("logNote").innerHTML = "The scanner has not run yet. Once the site is on GitHub, the first automatic scan runs within 12 hours (or immediately from the <b>Actions</b> tab → <b>Scan funding sources</b> → <b>Run workflow</b>). This table will then show, for every funder, whether its page could be read and how many notices were found.";
+    $("logTable").innerHTML = ""; return;
+  }
+  const ok = log.filter(l => l.status==="ok").length;
+  $("logNote").innerHTML = `${ok} of ${log.length} funder pages were read on the last scan. Pages marked <b>error</b> or with 0 notices may block automatic reading or list calls elsewhere — put a more specific page (or an RSS feed) in the <b>Watch URL</b> column of <code>data/sources.csv</code>.`;
+  $("logTable").innerHTML = `<thead><tr><th>Funder</th><th>Status</th><th class="num">Notices</th><th class="num">New</th><th>Note</th></tr></thead><tbody>` +
+    log.map(l => `<tr><td>${safeUrl(l.url) ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.source)}</a>` : esc(l.source)}</td><td><span class="status st-${l.status==="ok"?"open":l.status==="error"?"soon":"exp"}">${esc(l.status)}</span></td><td class="num">${l.found}</td><td class="num">${l.new}</td><td>${esc(l.message||"")}</td></tr>`).join("") + "</tbody>";
+}
+
+/* ---------- drawer ---------- */
+const drawer = $("drawer"), scrim = $("scrim"); let lastFocus = null;
+function showDrawer(){ drawer.classList.add("on"); scrim.classList.add("on"); drawer.setAttribute("aria-hidden","false"); $("dClose").focus(); }
+function closeDrawer(){ drawer.classList.remove("on"); scrim.classList.remove("on"); drawer.setAttribute("aria-hidden","true"); history.replaceState(null,"",location.pathname+location.search); if (lastFocus) lastFocus.focus(); }
+
+function openOpp(id){
+  const o = OPPS.find(x => x.id === id); if (!o) return;
+  lastFocus = document.activeElement;
+  const s = SRC[o.source] || {};
+  $("dChips").innerHTML = (o.isNew ? '<span class="new">NEW</span>' : "") + badge(o) + `<span class="chip">${esc(o.type)}</span>` + (o.category ? `<span class="chip">${esc(o.category)}</span>` : "");
+  $("dTitle").textContent = o.title;
+  $("dFunder").textContent = o.source;
+  const nextBox = o.next
+    ? `<div><div class="lbl">Deadline</div><div class="big">${fmt(o.next)}</div><div class="lbl st-${o.st}" style="font-weight:600">${esc(daysText(o))}</div></div>`
+    : `<div><div class="lbl">${o.st==="closed"?"Closed on":"Deadline"}</div><div class="big">${o.st==="closed"?fmt(o.last):esc(o.label)}</div></div>`;
+  let how;
+  if (o.steps && o.steps.length) how = `<ol class="steps">${o.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`;
+  else if (o.howText) how = `<p>${esc(o.howText).replace(/ • /g,"<br>• ")}</p><p style="margin-top:8px;font-size:.84rem;color:var(--ink-2)">Text taken from the circular. Usual steps for this funder:</p><ol class="steps">${applySteps(s).map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`;
+  else how = `<p style="font-size:.86rem;color:var(--ink-2)">The circular did not have a readable "how to apply" section. Usual steps for this funder:</p><ol class="steps">${applySteps(s).map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`;
+  $("dBody").innerHTML = `
+    <h4>Recent circular</h4><p>${esc(o.summary || "Open the circular for details.")}</p>
+    <h4>Deadline</h4>
+    <div class="dbox">${nextBox}<div><div class="lbl">${o.nextCycle ? "Next cycle" : "Found"}</div><div class="big" style="font-size:.9rem;font-weight:600">${esc(o.nextCycle || (o.firstSeen ? fmt(parse(o.firstSeen)) : "—"))}</div></div></div>
+    <p style="margin-top:8px;font-size:.86rem;color:var(--ink-2)">${esc(o.deadlineText)}</p>
+    ${o.amount ? `<h4>Funding</h4><p>${esc(o.amount)}</p>` : ""}
+    ${o.bd ? `<h4>Eligibility — Bangladesh</h4><p>${esc(o.bd)}</p>` : ""}
+    <h4>How to apply</h4>${how}
+    <div class="actions">
+      ${safeUrl(o.link) ? `<a class="btn primary" href="${esc(o.link)}" target="_blank" rel="noopener">${esc(o.linkLabel||"Open circular")} ↗</a>` : ""}
+      ${o.next ? `<button class="btn" type="button" id="ics">Add deadline to calendar</button>` : ""}
+      <button class="btn" type="button" id="toFunder">About this funder</button>
+    </div>
+    <h4>Follow ${esc(o.source)}</h4>${socialsHtml(s)}
+    <div class="verify">${o.origin==="verified" ? "Hand-checked entry." : "Found automatically on the funder's website on " + fmt(parse(o.firstSeen)) + ". Deadline and steps are extracted text — confirm on the circular."}</div>`;
+  if (o.next) $("ics").onclick = () => ics(o);
+  $("toFunder").onclick = () => openFunder(o.source);
+  showDrawer(); history.replaceState(null,"","#o="+encodeURIComponent(o.id));
+}
+
+function openFunder(name){
+  const s = SRC[name]; if (!s) return;
+  if (!drawer.classList.contains("on")) lastFocus = document.activeElement;
+  const mine = OPPS.filter(o => o.source === name).sort((a,b) => ({soon:0,open:1,roll:2,exp:3,closed:4})[a.st]-({soon:0,open:1,roll:2,exp:3,closed:4})[b.st]);
+  $("dChips").innerHTML = `<span class="chip">${esc(s.Category)}</span><span class="chip">${esc(s.Offers)}</span>`;
+  $("dTitle").textContent = s.Organization;
+  $("dFunder").textContent = s["What they fund"];
+  $("dBody").innerHTML = `
+    <h4>Website &amp; social pages</h4>${socialsHtml(s)}
+    <p style="margin-top:6px;font-size:.8rem;color:var(--ink-3)">Links verified from: ${esc(s["Links verified from"]||"—")}</p>
+    <h4>Current notices</h4>
+    ${mine.length ? `<div class="mini">${mine.map(o => `<button data-opp="${esc(o.id)}">${badge(o)} ${esc(o.title)}${o.next ? " — " + fmt(o.next) : ""}</button>`).join("")}</div>` : `<p style="font-size:.88rem;color:var(--ink-2)">No notices found right now. Follow the pages above for new calls.</p>`}
+    <h4>How to apply (usual steps)</h4><ol class="steps">${applySteps(s).map(x=>`<li>${esc(x)}</li>`).join("")}</ol>
+    <div class="verify">Scanner watches: ${safeUrl(s["Watch URL"]) ? `<a href="${esc(s["Watch URL"])}" target="_blank" rel="noopener">${esc(s["Watch URL"])}</a>` : "—"}</div>`;
+  showDrawer(); history.replaceState(null,"","#f="+encodeURIComponent(name));
+}
+
+document.addEventListener("click", e => {
+  const o = e.target.closest("[data-opp]"); if (o) return openOpp(o.dataset.opp);
+  const f = e.target.closest("[data-funder]"); if (f) return openFunder(f.dataset.funder);
+  const t = e.target.closest(".tab");
+  if (t){
+    document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b===t));
+    ["opps","dir","log"].forEach(k => $("tab-"+k).hidden = k !== t.dataset.tab);
+  }
+});
+$("dClose").onclick = closeDrawer; scrim.onclick = closeDrawer;
+document.addEventListener("keydown", e => { if (e.key==="Escape" && drawer.classList.contains("on")) closeDrawer(); });
+
+function ics(o){
+  const d = o.next, p = n => String(n).padStart(2,"0");
+  const a = `${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}`, n = new Date(d.getTime()+DAY), b = `${n.getFullYear()}${p(n.getMonth()+1)}${p(n.getDate())}`;
+  const clean = x => String(x).replace(/[,;\\\n]/g," ");
+  const body = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Grant Radar BD//EN","BEGIN:VEVENT",`UID:${o.id}-${a}@grant-radar`,`DTSTAMP:${a}T000000Z`,
+    `DTSTART;VALUE=DATE:${a}`,`DTEND;VALUE=DATE:${b}`,`SUMMARY:Deadline — ${clean(o.title).slice(0,120)}`,`DESCRIPTION:${clean(o.source)} ${clean(o.link)}`,
+    "BEGIN:VALARM","TRIGGER:-P7D","ACTION:DISPLAY","DESCRIPTION:Deadline in 7 days","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
+  const el = document.createElement("a"); el.href = URL.createObjectURL(new Blob([body],{type:"text/calendar"})); el.download = "deadline.ics"; el.click();
+}
+
+$("csv").onclick = () => {
+  const q = v => `"${String(v??"").replace(/"/g,'""')}"`;
+  const cols = ["Title","Funder","Funder category","Type","Status","Deadline","Themes","Summary","How to apply","Link","Source"];
+  const rows = filteredOpps().map(o => [o.title,o.source,o.category,o.type,o.label,o.next?o.next.toISOString().slice(0,10):"",o.themes.join("; "),o.summary,
+    o.steps ? o.steps.join(" | ") : o.howText, o.link, o.origin==="verified"?"Hand-checked":"Scanner"].map(q).join(","));
+  const el = document.createElement("a"); el.href = URL.createObjectURL(new Blob(["﻿"+cols.map(q).join(",")+"\n"+rows.join("\n")],{type:"text/csv"}));
+  el.download = "grant-radar-opportunities.csv"; el.click();
+};
+
+loadData();
+</script>
+</body>
+</html>
