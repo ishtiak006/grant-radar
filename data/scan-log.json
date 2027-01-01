@@ -1,30 +1,12 @@
 [
  {
-  "source": "UNICEF Bangladesh",
-  "url": "https://www.unicef.org/bangladesh/en",
+  "source": "FAO Bangladesh",
+  "url": "https://www.fao.org/bangladesh/en/",
   "status": "ok",
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 183
- },
- {
-  "source": "UNICEF Venture Fund",
-  "url": "https://www.unicefventurefund.org/",
-  "status": "ok",
-  "found": 1,
-  "new": 0,
-  "message": "",
-  "ms": 208
- },
- {
-  "source": "UN-Habitat",
-  "url": "https://unhabitat.org/",
-  "status": "ok",
-  "found": 2,
-  "new": 0,
-  "message": "",
-  "ms": 249
+  "ms": 81
  },
  {
   "source": "UNDP Bangladesh",
@@ -35,25 +17,44 @@
   "message": "HTTP 403"
  },
  {
+  "source": "UNICEF Venture Fund",
+  "url": "https://www.unicefventurefund.org/",
+  "status": "ok",
+  "found": 1,
+  "new": 0,
+  "message": "",
+  "ms": 191
+ },
+ {
+  "source": "UN-Habitat",
+  "url": "https://unhabitat.org/",
+  "status": "ok",
+  "found": 2,
+  "new": 0,
+  "message": "",
+  "ms": 224
+ },
+ {
+  "source": "UNICEF Bangladesh",
+  "url": "https://www.unicef.org/bangladesh/en",
+  "status": "ok",
+  "found": 0,
+  "new": 0,
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 254
+ },
+ {
   "source": "UNCDF",
   "url": "https://www.uncdf.org/",
   "status": "ok",
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 313
+  "ms": 292
  },
  {
   "source": "IFAD",
   "url": "https://www.ifad.org/en/",
-  "status": "error",
-  "found": 0,
-  "new": 0,
-  "message": "HTTP 403"
- },
- {
-  "source": "WFP Innovation Accelerator",
-  "url": "https://innovation.wfp.org/",
   "status": "error",
   "found": 0,
   "new": 0,
@@ -66,7 +67,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 340
+  "ms": 274
  },
  {
   "source": "Green Climate Fund",
@@ -75,16 +76,15 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 432
+  "ms": 280
  },
  {
-  "source": "World Bank Bangladesh",
-  "url": "https://www.worldbank.org/en/country/bangladesh",
-  "status": "ok",
+  "source": "WFP Innovation Accelerator",
+  "url": "https://innovation.wfp.org/",
+  "status": "error",
   "found": 0,
   "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 171
+  "message": "HTTP 403"
  },
  {
   "source": "Adaptation Fund",
@@ -93,16 +93,25 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 428
+  "ms": 289
  },
  {
-  "source": "FAO Bangladesh",
-  "url": "https://www.fao.org/bangladesh/en/",
+  "source": "UNEP",
+  "url": "https://www.unep.org/",
+  "status": "ok",
+  "found": 1,
+  "new": 0,
+  "message": "",
+  "ms": 565
+ },
+ {
+  "source": "World Bank Bangladesh",
+  "url": "https://www.worldbank.org/en/country/bangladesh",
   "status": "ok",
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 754
+  "ms": 181
  },
  {
   "source": "GEF Small Grants Programme",
@@ -111,7 +120,7 @@
   "found": 1,
   "new": 0,
   "message": "",
-  "ms": 532
+  "ms": 445
  },
  {
   "source": "ADB — Bangladesh Resident Mission",
@@ -122,13 +131,13 @@
   "message": "HTTP 403"
  },
  {
-  "source": "UNEP",
-  "url": "https://www.unep.org/",
+  "source": "JICA Bangladesh",
+  "url": "https://www.jica.go.jp/english/overseas/bangladesh/index.html",
   "status": "ok",
-  "found": 1,
+  "found": 0,
   "new": 0,
-  "message": "",
-  "ms": 1020
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 333
  },
  {
   "source": "EU Delegation to Bangladesh",
@@ -137,33 +146,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 363
- },
- {
-  "source": "JICA Bangladesh",
-  "url": "https://www.jica.go.jp/english/overseas/bangladesh/index.html",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 603
- },
- {
-  "source": "Global Center on Adaptation",
-  "url": "https://gca.org/",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 946
- },
- {
-  "source": "ADB Ventures",
-  "url": "https://ventures.adb.org/",
-  "status": "error",
-  "found": 0,
-  "new": 0,
-  "message": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "ms": 301
  },
  {
   "source": "IDRC (Canada)",
@@ -172,7 +155,16 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 277
+  "ms": 263
+ },
+ {
+  "source": "Global Center on Adaptation",
+  "url": "https://gca.org/",
+  "status": "ok",
+  "found": 0,
+  "new": 0,
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 899
  },
  {
   "source": "WaterAid Bangladesh",
@@ -183,13 +175,12 @@
   "message": "HTTP 403"
  },
  {
-  "source": "Embassy of the Netherlands, Dhaka",
-  "url": "https://www.netherlandsandyou.nl/web/bangladesh",
-  "status": "ok",
+  "source": "ADB Ventures",
+  "url": "https://ventures.adb.org/",
+  "status": "error",
   "found": 0,
   "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 792
+  "message": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  },
  {
   "source": "BRAC",
@@ -198,7 +189,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 233
+  "ms": 147
  },
  {
   "source": "Practical Action",
@@ -207,43 +198,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 245
- },
- {
-  "source": "GIZ Bangladesh",
-  "url": "https://www.giz.de/en/worldwide/362.html",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1032
- },
- {
-  "source": "IUCN",
-  "url": "https://www.iucn.org/",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 400
- },
- {
-  "source": "IWMI",
-  "url": "https://www.iwmi.org/",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 301
- },
- {
-  "source": "ICIMOD",
-  "url": "https://www.icimod.org/",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 389
+  "ms": 156
  },
  {
   "source": "Darwin Initiative (UK Defra)",
@@ -252,16 +207,34 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 633
+  "ms": 483
  },
  {
-  "source": "Wellcome",
-  "url": "https://wellcome.org/",
+  "source": "Embassy of the Netherlands, Dhaka",
+  "url": "https://www.netherlandsandyou.nl/web/bangladesh",
   "status": "ok",
-  "found": 1,
+  "found": 0,
   "new": 0,
-  "message": "",
-  "ms": 218
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 913
+ },
+ {
+  "source": "ICIMOD",
+  "url": "https://www.icimod.org/",
+  "status": "ok",
+  "found": 0,
+  "new": 0,
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 226
+ },
+ {
+  "source": "IWMI",
+  "url": "https://www.iwmi.org/",
+  "status": "ok",
+  "found": 0,
+  "new": 0,
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 238
  },
  {
   "source": "APN — Asia-Pacific Network for Global Change Research",
@@ -270,7 +243,34 @@
   "found": 3,
   "new": 2,
   "message": "",
-  "ms": 424
+  "ms": 323
+ },
+ {
+  "source": "Wellcome",
+  "url": "https://wellcome.org/",
+  "status": "ok",
+  "found": 1,
+  "new": 0,
+  "message": "",
+  "ms": 204
+ },
+ {
+  "source": "IUCN",
+  "url": "https://www.iucn.org/",
+  "status": "ok",
+  "found": 0,
+  "new": 0,
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 603
+ },
+ {
+  "source": "National Geographic Society",
+  "url": "https://www.nationalgeographic.org/society/",
+  "status": "ok",
+  "found": 1,
+  "new": 0,
+  "message": "",
+  "ms": 191
  },
  {
   "source": "Whitley Fund for Nature",
@@ -281,13 +281,13 @@
   "message": "HTTP 403"
  },
  {
-  "source": "National Geographic Society",
-  "url": "https://www.nationalgeographic.org/society/",
+  "source": "Global Resilience Partnership",
+  "url": "https://www.globalresiliencepartnership.org/",
   "status": "ok",
   "found": 1,
   "new": 0,
   "message": "",
-  "ms": 370
+  "ms": 1759
  },
  {
   "source": "TWAS",
@@ -296,16 +296,25 @@
   "found": 2,
   "new": 0,
   "message": "",
-  "ms": 623
+  "ms": 609
  },
  {
-  "source": "Rufford Foundation",
-  "url": "https://www.rufford.org/",
+  "source": "Oriental Bird Club",
+  "url": "https://www.orientalbirdclub.org/applications",
   "status": "ok",
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 486
+  "ms": 180
+ },
+ {
+  "source": "Global Greengrants Fund",
+  "url": "https://www.greengrants.org/",
+  "status": "ok",
+  "found": 0,
+  "new": 0,
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 169
  },
  {
   "source": "KOICA",
@@ -316,22 +325,22 @@
   "message": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  },
  {
-  "source": "Global Resilience Partnership",
-  "url": "https://www.globalresiliencepartnership.org/",
-  "status": "ok",
-  "found": 1,
-  "new": 0,
-  "message": "",
-  "ms": 2070
- },
- {
-  "source": "Oriental Bird Club",
-  "url": "https://www.orientalbirdclub.org/applications",
+  "source": "Rufford Foundation",
+  "url": "https://www.rufford.org/",
   "status": "ok",
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 280
+  "ms": 532
+ },
+ {
+  "source": "Echoing Green",
+  "url": "https://echoinggreen.org/",
+  "status": "ok",
+  "found": 0,
+  "new": 0,
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 140
  },
  {
   "source": "Conservation Leadership Programme",
@@ -342,49 +351,13 @@
   "message": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  },
  {
-  "source": "Echoing Green",
-  "url": "https://echoinggreen.org/",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 260
- },
- {
-  "source": "Global Greengrants Fund",
-  "url": "https://www.greengrants.org/",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 564
- },
- {
-  "source": "MIT Solve",
-  "url": "https://solve.mit.edu/",
-  "status": "ok",
-  "found": 1,
-  "new": 0,
-  "message": "",
-  "ms": 428
- },
- {
-  "source": "Toyota Foundation",
-  "url": "https://www.toyotafound.or.jp/english/grant/international/",
-  "status": "ok",
-  "found": 1,
-  "new": 0,
-  "message": "",
-  "ms": 1075
- },
- {
   "source": "Grand Challenges Canada",
   "url": "https://www.grandchallenges.ca/",
   "status": "ok",
   "found": 3,
   "new": 0,
   "message": "",
-  "ms": 244
+  "ms": 101
  },
  {
   "source": "Gates Foundation — Grand Challenges",
@@ -393,7 +366,25 @@
   "found": 4,
   "new": 0,
   "message": "",
-  "ms": 190
+  "ms": 181
+ },
+ {
+  "source": "MIT Solve",
+  "url": "https://solve.mit.edu/",
+  "status": "ok",
+  "found": 1,
+  "new": 0,
+  "message": "",
+  "ms": 367
+ },
+ {
+  "source": "Toyota Foundation",
+  "url": "https://www.toyotafound.or.jp/english/grant/international/",
+  "status": "ok",
+  "found": 1,
+  "new": 0,
+  "message": "",
+  "ms": 1045
  },
  {
   "source": "Hult Prize",
@@ -402,16 +393,7 @@
   "found": 3,
   "new": 0,
   "message": "",
-  "ms": 233
- },
- {
-  "source": "Mohamed bin Zayed Species Conservation Fund",
-  "url": "https://www.speciesconservation.org/",
-  "status": "ok",
-  "found": 1,
-  "new": 0,
-  "message": "",
-  "ms": 1648
+  "ms": 206
  },
  {
   "source": "Earthshot Prize",
@@ -420,7 +402,16 @@
   "found": 3,
   "new": 0,
   "message": "",
-  "ms": 765
+  "ms": 162
+ },
+ {
+  "source": "Mohamed bin Zayed Species Conservation Fund",
+  "url": "https://www.speciesconservation.org/",
+  "status": "ok",
+  "found": 1,
+  "new": 0,
+  "message": "",
+  "ms": 1604
  },
  {
   "source": "SEED",
@@ -429,7 +420,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1347
+  "ms": 1215
  },
  {
   "source": "Global Innovation Fund",
@@ -438,7 +429,16 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1443
+  "ms": 1315
+ },
+ {
+  "source": "GIZ Bangladesh",
+  "url": "https://www.giz.de/en/worldwide/362.html",
+  "status": "ok",
+  "found": 0,
+  "new": 0,
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 3151
  },
  {
   "source": "ClimateLaunchpad",
@@ -447,7 +447,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1789
+  "ms": 1334
  },
  {
   "source": "a2i (Aspire to Innovate)",
@@ -456,7 +456,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1653
+  "ms": 1800
  },
  {
   "source": "Arannayk Foundation",
@@ -465,7 +465,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1414
+  "ms": 1086
  },
  {
   "source": "fundsforNGOs",
@@ -474,7 +474,7 @@
   "found": 1,
   "new": 0,
   "message": "",
-  "ms": 160
+  "ms": 127
  },
  {
   "source": "Ministry of Science & Technology",
@@ -483,24 +483,7 @@
   "found": 11,
   "new": 0,
   "message": "",
-  "ms": 1786
- },
- {
-  "source": "Startup Bangladesh Limited",
-  "url": "https://startupbangladesh.gov.bd/",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 2763
- },
- {
-  "source": "Bangladesh Climate Change Trust",
-  "url": "https://www.bcct.gov.bd/",
-  "status": "error",
-  "found": 0,
-  "new": 0,
-  "message": "SSLError: HTTPSConnectionPool(host='www.bcct.gov.bd', port=443): Max retries exceeded with url: / (Caused by S"
+  "ms": 2160
  },
  {
   "source": "DevelopmentAid",
@@ -509,43 +492,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 527
- },
- {
-  "source": "Belmont Forum",
-  "url": "https://belmontforum.org/",
-  "status": "ok",
-  "found": 2,
-  "new": 2,
-  "message": "",
-  "ms": 463
- },
- {
-  "source": "Horizon Europe (EU Funding & Tenders Portal)",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 831
- },
- {
-  "source": "SNSF–SDC SOR4D Programme (Switzerland)",
-  "url": "https://snf.ch/en/Fb19rz5iYXpbuPyy/funding/programme/sor4d-programme",
-  "status": "ok",
-  "found": 1,
-  "new": 0,
-  "message": "",
-  "ms": 843
- },
- {
-  "source": "PKSF",
-  "url": "https://pksf.org.bd/",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 3022
+  "ms": 426
  },
  {
   "source": "Terra Viva Grants Directory",
@@ -554,7 +501,52 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1567
+  "ms": 1305
+ },
+ {
+  "source": "Belmont Forum",
+  "url": "https://belmontforum.org/",
+  "status": "ok",
+  "found": 2,
+  "new": 2,
+  "message": "",
+  "ms": 422
+ },
+ {
+  "source": "PKSF",
+  "url": "https://pksf.org.bd/",
+  "status": "ok",
+  "found": 0,
+  "new": 0,
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 3005
+ },
+ {
+  "source": "LightCastle Partners",
+  "url": "https://www.lightcastlepartners.com/",
+  "status": "ok",
+  "found": 1,
+  "new": 0,
+  "message": "",
+  "ms": 2213
+ },
+ {
+  "source": "Horizon Europe (EU Funding & Tenders Portal)",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal",
+  "status": "ok",
+  "found": 0,
+  "new": 0,
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 710
+ },
+ {
+  "source": "SNSF–SDC SOR4D Programme (Switzerland)",
+  "url": "https://snf.ch/en/Fb19rz5iYXpbuPyy/funding/programme/sor4d-programme",
+  "status": "ok",
+  "found": 1,
+  "new": 0,
+  "message": "",
+  "ms": 548
  },
  {
   "source": "JSPS (Japan)",
@@ -563,7 +555,15 @@
   "found": 2,
   "new": 0,
   "message": "",
-  "ms": 506
+  "ms": 429
+ },
+ {
+  "source": "DAAD",
+  "url": "https://www.daad.de/en/",
+  "status": "error",
+  "found": 0,
+  "new": 0,
+  "message": "HTTP 403"
  },
  {
   "source": "Alexander von Humboldt Foundation",
@@ -572,25 +572,7 @@
   "found": 6,
   "new": 1,
   "message": "",
-  "ms": 1138
- },
- {
-  "source": "Danida Fellowship Centre",
-  "url": "https://dfcentre.com/",
-  "status": "ok",
-  "found": 2,
-  "new": 0,
-  "message": "",
-  "ms": 1067
- },
- {
-  "source": "DAAD",
-  "url": "https://www.daad.de/en/",
-  "status": "ok",
-  "found": 0,
-  "new": 0,
-  "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1402
+  "ms": 1053
  },
  {
   "source": "The Royal Society (UK)",
@@ -599,7 +581,34 @@
   "found": 4,
   "new": 0,
   "message": "",
-  "ms": 715
+  "ms": 640
+ },
+ {
+  "source": "Danida Fellowship Centre",
+  "url": "https://dfcentre.com/",
+  "status": "ok",
+  "found": 2,
+  "new": 0,
+  "message": "",
+  "ms": 720
+ },
+ {
+  "source": "Startup Bangladesh Limited",
+  "url": "https://startupbangladesh.gov.bd/",
+  "status": "ok",
+  "found": 0,
+  "new": 0,
+  "message": "Page read, no notices matched (try a more specific Watch URL)",
+  "ms": 5351
+ },
+ {
+  "source": "OWSD — Organization for Women in Science for the Developing World",
+  "url": "https://owsd.net/",
+  "status": "ok",
+  "found": 1,
+  "new": 0,
+  "message": "",
+  "ms": 1341
  },
  {
   "source": "Sumitomo Foundation",
@@ -609,15 +618,6 @@
   "new": 0,
   "message": "",
   "ms": 873
- },
- {
-  "source": "OWSD — Organization for Women in Science for the Developing World",
-  "url": "https://owsd.net/",
-  "status": "ok",
-  "found": 1,
-  "new": 0,
-  "message": "",
-  "ms": 1542
  },
  {
   "source": "Krishi Gobeshona Foundation",
@@ -642,7 +642,15 @@
   "found": 2,
   "new": 0,
   "message": "",
-  "ms": 1106
+  "ms": 1172
+ },
+ {
+  "source": "The Explorers Club",
+  "url": "https://www.explorers.org/grants/",
+  "status": "error",
+  "found": 0,
+  "new": 0,
+  "message": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  },
  {
   "source": "Japan Fund for Global Environment (JFGE)",
@@ -651,7 +659,16 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1095
+  "ms": 1226
+ },
+ {
+  "source": "SANDEE (South Asian Network for Development and Environmental Economics)",
+  "url": "https://www.sandeeonline.org/",
+  "status": "ok",
+  "found": 1,
+  "new": 0,
+  "message": "",
+  "ms": 1445
  },
  {
   "source": "Primate Conservation Inc.",
@@ -668,15 +685,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1010
- },
- {
-  "source": "The Explorers Club",
-  "url": "https://www.explorers.org/grants/",
-  "status": "error",
-  "found": 0,
-  "new": 0,
-  "message": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "ms": 818
  },
  {
   "source": "People's Trust for Endangered Species (PTES)",
@@ -685,16 +694,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 430
- },
- {
-  "source": "SANDEE (South Asian Network for Development and Environmental Economics)",
-  "url": "https://www.sandeeonline.org/",
-  "status": "ok",
-  "found": 1,
-  "new": 0,
-  "message": "",
-  "ms": 1681
+  "ms": 394
  },
  {
   "source": "Keidanren Nature Conservation Fund (KNCF)",
@@ -703,15 +703,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1484
- },
- {
-  "source": "Bangladesh Agricultural Research Council (BARC)",
-  "url": "https://www.barc.gov.bd/",
-  "status": "error",
-  "found": 0,
-  "new": 0,
-  "message": "SSLError: HTTPSConnectionPool(host='www.barc.gov.bd', port=443): Max retries exceeded with url: / (Caused by S"
+  "ms": 1196
  },
  {
   "source": "University Grants Commission of Bangladesh",
@@ -720,7 +712,7 @@
   "found": 0,
   "new": 0,
   "message": "Page read, no notices matched (try a more specific Watch URL)",
-  "ms": 1965
+  "ms": 1701
  },
  {
   "source": "Bangladesh Academy of Sciences",
@@ -729,7 +721,7 @@
   "found": 2,
   "new": 0,
   "message": "",
-  "ms": 2495
+  "ms": 2466
  },
  {
   "source": "iDEA (ICT Division)",
@@ -740,11 +732,19 @@
   "message": "ConnectTimeout: HTTPSConnectionPool(host='idea.gov.bd', port=443): Max retries exceeded with url: / (Caused by Conne"
  },
  {
-  "source": "LightCastle Partners",
-  "url": "https://www.lightcastlepartners.com/",
+  "source": "Bangladesh Climate Change Trust",
+  "url": "https://www.bcct.gov.bd/",
   "status": "error",
   "found": 0,
   "new": 0,
-  "message": "ReadTimeout: HTTPSConnectionPool(host='www.lightcastlepartners.com', port=443): Read timed out. (read timeout=25)"
+  "message": "ConnectTimeout: HTTPSConnectionPool(host='www.bcct.gov.bd', port=443): Max retries exceeded with url: / (Caused by C"
+ },
+ {
+  "source": "Bangladesh Agricultural Research Council (BARC)",
+  "url": "https://www.barc.gov.bd/",
+  "status": "error",
+  "found": 0,
+  "new": 0,
+  "message": "ConnectTimeout: HTTPSConnectionPool(host='www.barc.gov.bd', port=443): Max retries exceeded with url: / (Caused by C"
  }
 ]
